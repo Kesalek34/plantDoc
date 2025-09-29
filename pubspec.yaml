@@ -1,7 +1,8 @@
 name: plant_doctor
-description: A Flutter app to detect plant diseases.
+description: A new Flutter project.
 
 publish_to: 'none'
+
 version: 1.0.0+1
 
 environment:
@@ -11,9 +12,9 @@ dependencies:
   flutter:
     sdk: flutter
   cupertino_icons: ^1.0.8
-  image_picker: ^0.8.7+5
-  tflite_flutter: ^0.9.0
-  image: ^4.0.17
+  image_picker: ^1.0.4
+  image: ^4.1.7
+  tflite_flutter: ^0.10.4
 
 dev_dependencies:
   flutter_test:
